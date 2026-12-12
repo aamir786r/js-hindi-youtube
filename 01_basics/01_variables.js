@@ -15,5 +15,4 @@ console.table([accountId,accountPassword,accountEmail,accountCity]);
 
 /*
 Prefer not to use var because of issues block scope and functional scope
-
 */
